@@ -1,6 +1,16 @@
-# Clocks in Orange — thatgamejam #02
+# Clocks in Orange: Godot 4 music-box puzzle game
 
-A music-box puzzle game built with Godot 4.7.2-stable (GDScript, GL Compatibility).
+A hand-painted 2D puzzle game built in Godot 4.7.2-stable (GDScript, GL Compatibility) for thatgamejam #02. Wind a music box, guide key fragments through moving paths, and time crossings over ocean platforms.
+
+**Collaborative project.** See [team credits](#team). Chris contributed code and technical setup; Lilith and Packy contributed writing, concept, art, production and animation as detailed below.
+
+- [Jam submission and game page](https://itch.io/jam/thatgamejam02/rate/5319588)
+- [Winding controller source](Level/objects/winding_object_controller.gd)
+- [Movable-object mechanic and editor tooling](docs/movable-objects.md)
+- [Regression tests and documentation](tests/README.md)
+- [Release status and acceptance limitations](docs/release/status.md)
+
+To explore the source, clone the repository, import `project.godot` in Godot 4.7.2-stable, and run the title scene. This is a team project, not a reusable asset pack; no general code/asset license is granted. Human playtesting and exported-build acceptance are separate from automated checks.
 
 ## Current direction
 
